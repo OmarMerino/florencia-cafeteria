@@ -1,0 +1,26 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Carta from "../components/Carta.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Florencia · Carta</title>
+    <meta name="description" content="Carta de Florencia, restaurante, bar y cafetería: cafetería, desayunos, hamburguesas, platos de fondo, bar y happy hour 2x, con precios." />
+    <meta name="theme-color" content="#e0356d" />
+    <link rel="icon" href="/img/logo_florencia.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <Header />
+    <Carta />
+    <Footer />
+  </body>
+</html>

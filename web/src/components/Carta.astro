@@ -1,0 +1,234 @@
+---
+import { secciones, byId, clp, imagenDe, textoBusqueda, totalProductos } from "../lib/menu";
+---
+
+<main class="sheet" id="carta">
+  <form class="finder" role="search" data-finder>
+    <label class="visually-hidden" for="buscar">Buscar en la carta</label>
+    <input class="finder__input" id="buscar" type="search" name="q" placeholder="Buscar en la carta…" autocomplete="off" enterkeyhint="search" />
+    <p class="finder__count" aria-live="polite" data-count>{totalProductos} productos</p>
+  </form>
+
+  {secciones.map((s) => (
+    <section class="sec" id={s.id} data-sec aria-labelledby={`sec-${s.id}`}>
+      <h2 class="sec__title" id={`sec-${s.id}`}>{s.nombre}</h2>
+      {s.cats.map((id) => {
+        const c = byId[id];
+        const soloUna = s.cats.length === 1;
+        return (
+          <div class="cat" data-cat>
+            {!soloUna && <h3 class="cat__title">{c.nombre}</h3>}
+            {c.nota && <p class="cat__note">{c.nota}</p>}
+            <ul class="items">
+              {c.productos.map((p) => {
+                const img = imagenDe(p);
+                const precio = p.precio ? clp(p.precio) : p.variantes ? `desde ${clp(Math.min(...p.variantes.map((v) => v.precio)))}` : "";
+                return (
+                  <li class="item" data-item data-text={textoBusqueda(p, c)}>
+                    <button
+                      class="item__thumb"
+                      type="button"
+                      data-expand
+                      data-nombre={p.nombre}
+                      data-desc={p.descripcion || ""}
+                      data-precio={p.promo ? `2 × ${precio}` : precio}
+                      data-img={img}
+                      aria-label={`Ver imagen de ${p.nombre}`}
+                    >
+                      <img src={img} width="72" height="72" alt="" loading="lazy" decoding="async" />
+                    </button>
+                    <div class="item__body">
+                      <div class="item__row">
+                        <h4 class="item__name">
+                          {p.nombre}
+                          {p.vegano && <span class="item__leaf">vegano</span>}
+                        </h4>
+                        {p.precio && <span class="item__price">{p.promo ? `2 × ${clp(p.precio)}` : clp(p.precio)}</span>}
+                      </div>
+                      {p.descripcion && <p class="item__desc">{p.descripcion}</p>}
+                      {p.variantes && (
+                        <ul class="variants">
+                          {p.variantes.map((v) => (
+                            <li><span>{v.nombre}</span><span class="item__price">{clp(v.precio)}</span></li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+            {c.extra && <p class="cat__extra">{c.extra.nombre}: cualquiera por {clp(c.extra.precio_adicional)} más.</p>}
+            {c.extras && (
+              <ul class="extras">
+                {c.extras.map((e) => (<li><span>{e.nombre}</span><span class="item__price">+{clp(e.precio_adicional)}</span></li>))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
+    </section>
+  ))}
+
+  <p class="sheet__empty" data-empty hidden>Nada con ese nombre. Prueba con otra palabra.</p>
+</main>
+
+<dialog class="lightbox" data-lightbox aria-labelledby="lb-nombre">
+  <button class="lightbox__close" type="button" data-close aria-label="Cerrar">×</button>
+  <img class="lightbox__img" src="/img/placeholder.svg" width="800" height="800" alt="" data-lb-img />
+  <div class="lightbox__text">
+    <h2 class="lightbox__name" id="lb-nombre" data-lb-nombre></h2>
+    <p class="lightbox__desc" data-lb-desc></p>
+    <p class="lightbox__price" data-lb-precio></p>
+  </div>
+</dialog>
+
+<style>
+  .sheet {
+    max-width: var(--sheet-max);
+    margin: 0 auto 16px;
+    background: var(--white) url("/img/marmol.jpg") center / 512px repeat;
+    padding: 20px var(--gutter) 32px;
+    border-radius: var(--radius);
+  }
+  @media (max-width: 760px) {
+    .sheet { margin-inline: 8px; }
+  }
+  @media (min-width: 761px) {
+    .sheet { padding: 32px 40px 48px; margin-bottom: 32px; }
+  }
+
+  .finder { display: grid; gap: 6px; margin-bottom: 24px; }
+  .finder__input {
+    width: 100%; min-height: 48px; padding: 0 14px;
+    border: 2px solid var(--paper); border-radius: var(--radius);
+    background: var(--paper); color: var(--ink);
+    font-size: 16px; /* evita el zoom de iOS */
+  }
+  .finder__input:focus { outline: none; border-color: var(--gold); background: var(--white); }
+  .finder__input::placeholder { color: var(--ink-soft); opacity: 1; }
+  .finder__count { font-size: var(--t-xs); color: var(--ink-soft); }
+
+  .sec { scroll-margin-top: calc(var(--header-h) + 8px); }
+  .sec + .sec { margin-top: 36px; }
+  .sec__title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: var(--t-l); line-height: 1.1; color: var(--gold);
+    text-transform: uppercase; letter-spacing: 0.12em;
+    padding-bottom: 8px; margin-bottom: 12px;
+    border-bottom: 2px solid var(--gold);
+  }
+  .cat + .cat { margin-top: 24px; }
+  .cat__title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: var(--t-m); color: var(--gold-deep);
+    margin-bottom: 8px;
+  }
+  .cat__note { font-size: var(--t-xs); color: var(--ink-soft); margin-bottom: 8px; }
+
+  .items { display: grid; }
+  .item {
+    display: grid; grid-template-columns: 72px 1fr; gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--grey-line);
+  }
+  .item:last-child { border-bottom: 0; }
+  .item__thumb {
+    width: 72px; height: 72px; overflow: hidden;
+    border-radius: var(--radius); background: var(--paper);
+    transition: transform 120ms var(--ease-out);
+  }
+  .item__thumb:active { transform: scale(0.95); }
+  .item__thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .item__body { min-width: 0; }
+  .item__row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .item__name { font-size: var(--t-m); font-weight: 700; color: var(--fucsia-deep); line-height: 1.25; }
+  .item__leaf {
+    display: inline-block; margin-left: 6px; padding: 0 6px;
+    background: #e3efd2; color: var(--leaf);
+    font-size: var(--t-xs); font-weight: 500; line-height: 1.6; vertical-align: 2px;
+    border-radius: var(--radius);
+  }
+  .item__price { font-weight: 600; white-space: nowrap; }
+  .item__desc { font-size: var(--t-s); line-height: 1.4; color: #222; margin-top: 2px; }
+  .variants { display: grid; gap: 2px; margin-top: 6px; }
+  .variants li { display: flex; justify-content: space-between; gap: 10px; }
+  .cat__extra { margin-top: 10px; font-size: var(--t-s); color: var(--gold-deep); font-weight: 500; }
+  .extras { display: grid; gap: 4px; margin-top: 10px; font-weight: 500; }
+  .extras li { display: flex; justify-content: space-between; gap: 10px; }
+  .sheet__empty { margin-top: 12px; font-family: var(--font-display); font-size: var(--t-m); }
+
+  .item.is-hidden, .cat.is-hidden, .sec.is-hidden { display: none; }
+
+  /* imagen expandida */
+  .lightbox {
+    width: min(92vw, 520px); max-height: 92svh;
+    padding: 0; border: 0; border-radius: 8px;
+    background: var(--white); color: var(--ink);
+    overflow: hidden;
+  }
+  .lightbox::backdrop { background: rgba(60, 0, 20, 0.6); }
+  .lightbox[open] { animation: lb-in 220ms var(--ease-out); }
+  @keyframes lb-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } }
+  .lightbox__img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--paper); }
+  .lightbox__text { padding: 16px 18px 20px; display: grid; gap: 4px; }
+  .lightbox__name { font-family: var(--font-display); font-size: var(--t-l); color: var(--fucsia-deep); line-height: 1.15; }
+  .lightbox__desc { font-size: var(--t-s); color: #222; }
+  .lightbox__price { font-weight: 700; font-size: var(--t-m); margin-top: 4px; }
+  .lightbox__close {
+    position: absolute; top: 10px; right: 10px;
+    width: 40px; height: 40px; border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92); color: var(--ink);
+    font-size: 28px; line-height: 1;
+  }
+</style>
+
+<script>
+  // Buscador: filtra productos, categorías y secciones. Sin script, la carta completa queda visible.
+  const input = document.querySelector<HTMLInputElement>("#buscar");
+  const form = document.querySelector<HTMLFormElement>("[data-finder]");
+  const count = document.querySelector<HTMLElement>("[data-count]");
+  const empty = document.querySelector<HTMLElement>("[data-empty]");
+  const items = [...document.querySelectorAll<HTMLElement>("[data-item]")];
+  const total = items.length;
+  const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
+
+  function run() {
+    if (!input) return;
+    const q = norm(input.value);
+    let shown = 0;
+    for (const it of items) {
+      const hit = !q || (it.dataset.text || "").includes(q);
+      it.classList.toggle("is-hidden", !hit);
+      if (hit) shown++;
+    }
+    for (const c of document.querySelectorAll<HTMLElement>("[data-cat]")) c.classList.toggle("is-hidden", !c.querySelector("[data-item]:not(.is-hidden)"));
+    for (const s of document.querySelectorAll<HTMLElement>("[data-sec]")) s.classList.toggle("is-hidden", !s.querySelector("[data-item]:not(.is-hidden)"));
+    if (count) count.textContent = q ? `${shown} de ${total} productos` : `${total} productos`;
+    if (empty) empty.hidden = shown > 0;
+  }
+  input?.addEventListener("input", run);
+  form?.addEventListener("submit", (e) => { e.preventDefault(); run(); input?.blur(); });
+
+  // Imagen expandida
+  const lb = document.querySelector<HTMLDialogElement>("[data-lightbox]");
+  const lbImg = lb?.querySelector<HTMLImageElement>("[data-lb-img]");
+  const lbNombre = lb?.querySelector<HTMLElement>("[data-lb-nombre]");
+  const lbDesc = lb?.querySelector<HTMLElement>("[data-lb-desc]");
+  const lbPrecio = lb?.querySelector<HTMLElement>("[data-lb-precio]");
+  document.addEventListener("click", (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLElement>("[data-expand]");
+    if (btn && lb && lbImg && lbNombre && lbDesc && lbPrecio) {
+      lbImg.src = btn.dataset.img || "";
+      lbImg.alt = btn.dataset.nombre || "";
+      lbNombre.textContent = btn.dataset.nombre || "";
+      lbDesc.textContent = btn.dataset.desc || "";
+      lbDesc.hidden = !btn.dataset.desc;
+      lbPrecio.textContent = btn.dataset.precio || "";
+      lb.showModal();
+      return;
+    }
+    if (lb && (e.target as HTMLElement).closest("[data-close]")) lb.close();
+    if (lb && e.target === lb) lb.close(); // toque fuera de la tarjeta
+  });
+</script>

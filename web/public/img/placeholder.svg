@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Imagen pendiente">
+  <rect width="400" height="400" fill="#f3e4e7"/>
+  <g fill="none" stroke="#e0356d" stroke-width="10" stroke-linecap="round">
+    <ellipse cx="200" cy="200" rx="78" ry="110" transform="rotate(-30 200 200)"/>
+    <path d="M160 130 C 215 170, 185 230, 240 270" transform="rotate(-30 200 200)"/>
+  </g>
+  <text x="200" y="350" text-anchor="middle" font-family="Jost, sans-serif" font-size="22" fill="#6b5050">Foto pendiente</text>
+</svg>

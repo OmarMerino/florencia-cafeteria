@@ -1,0 +1,1180 @@
+{
+  "meta": {
+    "negocio": "Florencia",
+    "tagline": "Restaurante • Bar • Cafetería",
+    "fuente": "carta_pdf.pdf (10 páginas, exportado desde Canva el 2026-09-08, autor: Marce Hidalgo)",
+    "moneda": "CLP",
+    "formato_precio_original": "$X.XXX (punto como separador de miles)",
+    "extraido_el": "2026-11-13"
+  },
+  "lineamientos_graficos": {
+    "paleta": {
+      "primario_fucsia": {
+        "hex": "#e0356d",
+        "rgb": [
+          224,
+          53,
+          109
+        ],
+        "uso": "Nombre de cada producto, títulos de subcategorías de bebestibles (WHISKY, VINOS, COCKTAILS…), título 'HAMBURGESAS', texto '2X' del happy hour, nombre 'Florencia' en portada, ilustraciones decorativas en línea (tetera, vaso, torta, sándwich, papas)"
+      },
+      "fucsia_alterno": {
+        "hex": "#df3280",
+        "rgb": [
+          223,
+          50,
+          128
+        ],
+        "uso": "Título 'HAPPY' del happy hour, 'Menu Niño'; también aparece en rellenos vectoriales de ilustraciones"
+      },
+      "fucsia_logo": {
+        "hex": "#d63a69",
+        "rgb": [
+          214,
+          58,
+          105
+        ],
+        "uso": "Círculo del isotipo (letra F + grano de café en blanco). Es el fucsia rasterizado del logo; en web puede unificarse con #e0356d"
+      },
+      "rosa_oscuro": {
+        "hex": "#ca4d7e",
+        "rgb": [
+          202,
+          77,
+          126
+        ],
+        "uso": "Subtítulo 'BOTELLAS' en vinos; sombras/relleno secundario de ilustraciones"
+      },
+      "dorado_ocre": {
+        "hex": "#b68538",
+        "rgb": [
+          182,
+          133,
+          56
+        ],
+        "uso": "Títulos de categoría (CALIENTES, INFUSIONES, DESAYUNOS, SALADOS, BEBESTIBLES…), subtítulo 'MENÚ' en portada, TODAS las líneas divisorias y el marco de página, rombos decorativos, textos 'INCLUYEN', 'POR $ 1.490', 'EN DELICIOSO PAN DE PAPA', 'MECHADAS EN PAN CIABATTA', iconos florales de esquina, lupa del logo 'Florencia' de pie de página en versión clara"
+      },
+      "fondo_rosa_palido": {
+        "hex": "#fff2f2",
+        "rgb": [
+          255,
+          242,
+          242
+        ],
+        "uso": "Color base del fondo de todas las páginas. Sobre él va multiplicada una textura de papel arrugado en escala de grises (promedio #d8d8d8), lo que da un fondo renderizado promedio de #faeeee"
+      },
+      "fondo_renderizado": {
+        "hex": "#faeeee",
+        "rgb": [
+          250,
+          238,
+          238
+        ],
+        "uso": "Valor plano equivalente del fondo si no se usa la textura de papel"
+      },
+      "texto_negro": {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "uso": "Precios, descripciones, nombres de bebestibles/cocktails, sombra desplazada de los títulos dorados (efecto 'shadow' de Canva)"
+      },
+      "marron_rosado": {
+        "hex": "#6b5050",
+        "rgb": [
+          107,
+          80,
+          80
+        ],
+        "uso": "Tagline 'Restaurante • Bar • Cafetería' en portada"
+      },
+      "rosa_grisaceo": {
+        "hex": "#d4c3c3",
+        "rgb": [
+          212,
+          195,
+          195
+        ],
+        "uso": "Firma caligráfica 'Florencia' al pie de cada página interior"
+      },
+      "blanco": {
+        "hex": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "uso": "Letra F y grano de café dentro del isotipo"
+      },
+      "gris_claro": {
+        "hex": "#c9c9c9",
+        "rgb": [
+          201,
+          201,
+          201
+        ],
+        "uso": "Detalles menores en ilustraciones"
+      },
+      "verde_oliva_happy_hour": {
+        "hex": "#3a6706",
+        "rgb": [
+          58,
+          103,
+          6
+        ],
+        "uso": "Palabra 'Hour' caligráfica y borde inferior punteado en la página Happy Hour"
+      },
+      "verde_vegano": {
+        "hex": "#77a740",
+        "rgb": [
+          119,
+          167,
+          64
+        ],
+        "uso": "Icono de hoja (opción vegana) junto a 'Fajita Vegana' y 'Burger Vegano'"
+      },
+      "verde_vegano_claro": {
+        "hex": "#acd137",
+        "rgb": [
+          172,
+          209,
+          55
+        ],
+        "uso": "Segundo tono del icono de hoja vegana"
+      },
+      "beige_dorado": {
+        "hex": "#d2b27c",
+        "rgb": [
+          210,
+          178,
+          124
+        ],
+        "uso": "Relleno suave del óvalo 'MECHADAS EN PAN CIABATTA'"
+      }
+    },
+    "tipografias": {
+      "titulos_categoria": {
+        "familia": "Playfair Display",
+        "pesos": [
+          "Bold",
+          "ExtraBold",
+          "Black"
+        ],
+        "tamanos_pt": [
+          18.5,
+          21.7,
+          24.5,
+          25.9,
+          29.7,
+          36.3
+        ],
+        "estilo": "MAYÚSCULAS con letter-spacing muy amplio (texto espaciado letra por letra), color #b68538 con sombra desplazada en negro",
+        "ejemplos": [
+          "CALIENTES",
+          "INFUSIONES",
+          "DESAYUNOS",
+          "SALADOS",
+          "PARA COMPARTIR"
+        ]
+      },
+      "titulos_categoria_alt": {
+        "familia": "Glacial Indifference",
+        "peso": "Bold",
+        "tamano_pt": 20,
+        "estilo": "MAYÚSCULAS espaciadas, color #b68538 (HAMBURGESAS en #e0356d), con sombra negra",
+        "ejemplos": [
+          "HAMBURGESAS",
+          "SANDWICHES",
+          "PLATOS DE FONDO"
+        ]
+      },
+      "titulos_bebestibles": {
+        "familia": "Yeseva One",
+        "peso": "Regular",
+        "tamano_pt": 28,
+        "estilo": "MAYÚSCULAS, color #e0356d (BEBESTIBLES en #b68538)",
+        "ejemplos": [
+          "WHISKY",
+          "VINOS",
+          "CERVEZAS",
+          "COCKTAILS",
+          "SIN ALCOHOL"
+        ]
+      },
+      "nombre_producto": {
+        "familia": "Glacial Indifference",
+        "peso": "Bold",
+        "tamano_pt": 16,
+        "color": "#e0356d",
+        "nota": "En bebestibles/cocktails/happy hour los nombres van en MAYÚSCULAS, Glacial Indifference Bold 13.1–14.7 pt, color negro"
+      },
+      "descripcion_producto": {
+        "familia": "Cormorant Garamond",
+        "pesos": [
+          "SemiBold (principal)",
+          "Bold",
+          "Regular"
+        ],
+        "tamanos_pt": [
+          11,
+          12.4,
+          14,
+          16
+        ],
+        "color": "#000000",
+        "estilo": "Serif, texto justificado"
+      },
+      "precio": {
+        "familia": "Glacial Indifference Bold (cafetería, dulces, bebestibles) / Frankfurter Com Medium (salados, para compartir, platos de fondo)",
+        "tamanos_pt": [
+          12,
+          14,
+          16
+        ],
+        "color": "#000000",
+        "alineacion": "A la derecha, en la misma línea que el nombre"
+      },
+      "portada": {
+        "nombre_marca": "Playfair Display Regular 62 pt, #e0356d",
+        "subtitulo_menu": "Sackers Gothic Std Light 22 pt, #b68538, espaciado amplio",
+        "tagline": "Didact Gothic Regular 16 pt, #6b5050"
+      },
+      "firma_pie_pagina": {
+        "familia": "Mistrully (script)",
+        "tamano_pt": 15,
+        "color": "#d4c3c3",
+        "texto": "Florencia"
+      },
+      "etiqueta_bebidas": {
+        "familia": "Montserrat Regular",
+        "tamano_pt": 18.5,
+        "color": "#b68538",
+        "texto": "B E B I D A S"
+      },
+      "otras": {
+        "INCLUYEN": "SEGO 13.8 pt #b68538",
+        "etiquetas_pan": "Aleo Bold 10 pt + Glacial Indifference Bold 10–12 pt, #b68538",
+        "happy_hour_HAPPY": "New Icon Serif Condensed 147.8 pt, #df3280",
+        "happy_hour_Hour": "Sloop Script Pro Regular 174.6 pt, #3a6706",
+        "happy_hour_2X": "Atsanee Regular 48.3 pt, #e0356d"
+      },
+      "equivalentes_web_sugeridos": {
+        "Playfair Display": "Google Fonts: Playfair Display",
+        "Cormorant Garamond": "Google Fonts: Cormorant Garamond",
+        "Yeseva One": "Google Fonts: Yeseva One",
+        "Glacial Indifference": "No está en Google Fonts (es gratuita, de Canva). Alternativas: Outfit, Jost o Poppins",
+        "Frankfurter Com Medium": "Alternativa: Fredoka Bold o Baloo 2",
+        "Mistrully": "Alternativa script: Mrs Saint Delafield o Allura",
+        "Sackers Gothic": "Alternativa: Montserrat Light con letter-spacing 0.3em",
+        "Didact Gothic": "Google Fonts: Didact Gothic"
+      }
+    },
+    "layout": {
+      "formato_pagina": "A4 vertical (595.5 × 842.25 pt)",
+      "marco": "Rectángulo de borde dorado #b68538, 0.75 pt, con margen de ~45 pt en portada; en interiores las líneas horizontales doradas salen hasta el borde de la página",
+      "lineas_divisorias": "Líneas horizontales doradas #b68538 de 0.75 pt (finas) y 1.5 pt (destacadas) separando categorías; a veces se interrumpen para dejar el título de la categoría 'flotando' sobre la línea",
+      "columnas": "2 columnas por categoría en la mayoría de páginas; 3 columnas en Smoothies y Batidos",
+      "logo": "Isotipo circular fucsia (#d63a69) con F blanca y grano de café; 246×240 px; en portada centrado arriba (~90 pt), en interiores en esquina superior derecha (~57–66 pt)",
+      "pie_pagina": "Firma script 'Florencia' centrada, color #d4c3c3",
+      "decoracion": "Ilustraciones line-art de grano/taza/tetera/torta/sándwich/papas/copa en fucsia a baja opacidad; motivos florales dorados en esquinas superiores izquierdas; rombos dorados en portada",
+      "fondo": "Textura de papel arrugado en escala de grises multiplicada sobre #fff2f2",
+      "iconos": "Hoja verde (#77a740/#acd137) para opciones veganas; emoji de helado junto a 'Helados Rozzeto'"
+    }
+  },
+  "categorias": [
+    {
+      "id": "bebidas-calientes",
+      "nombre": "Bebidas Calientes",
+      "titulo_original": "BEBIDAS CALIENTES",
+      "pagina": 2,
+      "productos": [
+        {
+          "nombre": "Espresso",
+          "descripcion": "Una carga de café.",
+          "variantes": [
+            {
+              "nombre": "Simple",
+              "precio": 2490
+            },
+            {
+              "nombre": "Doble",
+              "precio": 2990
+            }
+          ],
+          "nombre_original": "Expresso"
+        },
+        {
+          "nombre": "Cortado",
+          "descripcion": "Carga de café con leche texturizada.",
+          "variantes": [
+            {
+              "nombre": "Simple",
+              "precio": 2690
+            },
+            {
+              "nombre": "Doble",
+              "precio": 3490
+            }
+          ]
+        },
+        {
+          "nombre": "Americano",
+          "descripcion": "Shot de café espresso diluido en agua caliente.",
+          "precio": 2990
+        },
+        {
+          "nombre": "Cappuccino",
+          "descripcion": "Shot de café, con leche texturizada.",
+          "precio": 3490,
+          "nombre_original": "Capuccino"
+        },
+        {
+          "nombre": "Cappuccino Sabores",
+          "descripcion": "El clásico cappuccino más una base de syrup de sabor a elección.",
+          "precio": 3690,
+          "nombre_original": "Capuccino Sabores"
+        },
+        {
+          "nombre": "Latte",
+          "descripcion": "Dosis de espresso, mezclado con una gran cantidad de leche texturizada.",
+          "precio": 3590
+        },
+        {
+          "nombre": "Café irlandés",
+          "descripcion": "Café espresso combinado con whisky irlandés, goma y una capa suave de crema chantilly.",
+          "precio": 4290,
+          "nombre_original": "Cafe irlandes"
+        },
+        {
+          "nombre": "Chocolate Caliente",
+          "descripcion": "Mezcla de cacao, chocolate y leche, generando textura y cremosidad.",
+          "precio": 4490
+        },
+        {
+          "nombre": "Chocolate Caliente Blanco",
+          "descripcion": "Hecho en base a chocolate blanco y leche.",
+          "precio": 4490
+        },
+        {
+          "nombre": "Moka",
+          "descripcion": "Dosis de espresso, leche vaporizada y chocolate.",
+          "precio": 4290
+        },
+        {
+          "nombre": "Chai Latte",
+          "descripcion": "Té chai con una mezcla de especias aromáticas y leche texturizada.",
+          "precio": 4290
+        },
+        {
+          "nombre": "Matcha Latte",
+          "descripcion": "Clásico té verde matcha con leche vaporizada y un shot de café espresso.",
+          "precio": 4490
+        },
+        {
+          "nombre": "Ristretto",
+          "descripcion": "Una versión más concentrada del espresso.",
+          "precio": 2190
+        },
+        {
+          "nombre": "Caramel Macchiato",
+          "descripcion": "Base de caramelo con espresso, y leche texturizada.",
+          "precio": 4290
+        }
+      ]
+    },
+    {
+      "id": "infusiones",
+      "nombre": "Infusiones",
+      "titulo_original": "INFUSIONES",
+      "pagina": 3,
+      "productos": [
+        {
+          "nombre": "Té Sabores",
+          "descripcion": "Variedad del día.",
+          "precio": 2190
+        }
+      ]
+    },
+    {
+      "id": "cafeteria-helada",
+      "nombre": "Cafetería Helada",
+      "titulo_original": "CAFETERÍA HELADA",
+      "pagina": 3,
+      "productos": [
+        {
+          "nombre": "Ice Latte",
+          "descripcion": "Shot de espresso con abundante leche fría y hielo.",
+          "precio": 3990
+        },
+        {
+          "nombre": "Orange Coffee",
+          "descripcion": "Doble Shot de espresso servido sobre jugo de naranja y hielo.",
+          "precio": 3990,
+          "nombre_original": "Orange Coffe"
+        },
+        {
+          "nombre": "Ice Tea Sabores",
+          "descripcion": "Refrescante ice tea en variedades.",
+          "precio": 3690
+        },
+        {
+          "nombre": "Ice Cappuccino",
+          "descripcion": "Doble espresso, leche texturizada más hielo.",
+          "precio": 3990,
+          "nombre_original": "Ice Capuccino"
+        }
+      ]
+    },
+    {
+      "id": "smoothies-batidos",
+      "nombre": "Smoothies y Batidos",
+      "titulo_original": "SMOOTHIES Y BATIDOS",
+      "pagina": 3,
+      "productos": [
+        {
+          "nombre": "Smoothie Frambuesa",
+          "descripcion": "Batido de frambuesa con leche, con leve toque dulce.",
+          "precio": 4490
+        },
+        {
+          "nombre": "Smoothie Frutilla",
+          "descripcion": "Batido de frutilla con leche, con leve toque dulce.",
+          "precio": 4190
+        },
+        {
+          "nombre": "Leche con Plátano",
+          "descripcion": "Plátano batido con leche, con leve toque dulce.",
+          "precio": 3990
+        }
+      ]
+    },
+    {
+      "id": "desayunos",
+      "nombre": "Desayunos",
+      "titulo_original": "DESAYUNOS",
+      "pagina": 4,
+      "nota": "INCLUYEN: Café americano, cortado o té y jugo natural.",
+      "productos": [
+        {
+          "nombre": "En casa",
+          "descripcion": "Huevos revueltos con tomate, tostadas, queso, jamón, mantequilla y mermelada.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Americano",
+          "descripcion": "Huevos revueltos con tocino, mantequilla, mermelada, rollito de canela o donuts.",
+          "precio": 10490
+        }
+      ]
+    },
+    {
+      "id": "tostadas-huevos",
+      "nombre": "Tostadas y Huevos",
+      "titulo_original": "TOSTADAS Y HUEVOS",
+      "pagina": 4,
+      "productos": [
+        {
+          "nombre": "Tostadas con mermelada",
+          "descripcion": "Tostadas con un pocillo de mermelada.",
+          "precio": 3590
+        },
+        {
+          "nombre": "Tostadas con palta",
+          "descripcion": "Tostadas con un pocillo de palta.",
+          "precio": 4490
+        },
+        {
+          "nombre": "Omelette",
+          "descripcion": "Jamón, queso y tomate + tostadas.",
+          "precio": 5490
+        },
+        {
+          "nombre": "Paila de huevo",
+          "descripcion": "Huevo revuelto con jamón y tostadas.",
+          "precio": 4990
+        }
+      ]
+    },
+    {
+      "id": "brunch-bolleria",
+      "nombre": "Brunch y Bollería",
+      "titulo_original": "BRUNCH Y BOLLERÍA",
+      "pagina": 4,
+      "productos": [
+        {
+          "nombre": "Croissant Jamón, Queso & Crema",
+          "descripcion": "Croissant relleno de jamón pierna, queso mantecoso y un toque suave de crema.",
+          "precio": 4490,
+          "nombre_original": "Croissant Jamon, Queso & Crema"
+        },
+        {
+          "nombre": "Croissant Dulce (Manjar)",
+          "descripcion": "Masa de hoja francesa, rellena con manjar.",
+          "precio": 3490
+        }
+      ]
+    },
+    {
+      "id": "dulces-antojos",
+      "nombre": "Dulces y Antojos",
+      "titulo_original": "DULCES Y ANTOJOS",
+      "pagina": 5,
+      "productos": [
+        {
+          "nombre": "Volcán de chocolate",
+          "descripcion": "+ 1 bola de helado.",
+          "precio": 5990
+        },
+        {
+          "nombre": "Brownie chocolate",
+          "descripcion": "+ 1 bola de helado.",
+          "precio": 5990
+        },
+        {
+          "nombre": "Helados Rozzeto",
+          "descripcion": null,
+          "variantes": [
+            {
+              "nombre": "1 Sabor",
+              "precio": 3600
+            },
+            {
+              "nombre": "2 Sabores",
+              "precio": 4300
+            },
+            {
+              "nombre": "3 Sabores",
+              "precio": 5300
+            }
+          ]
+        },
+        {
+          "nombre": "Churros",
+          "descripcion": "8 Churros + salsa de manjar y nutella.",
+          "precio": 5990
+        },
+        {
+          "nombre": "Trozo de torta",
+          "descripcion": "Consultar por tortas disponibles del día.",
+          "precio": 3990
+        },
+        {
+          "nombre": "Torta amor",
+          "descripcion": null,
+          "precio": 4390
+        },
+        {
+          "nombre": "Donuts rellenos",
+          "descripcion": null,
+          "precio": 1990
+        },
+        {
+          "nombre": "Rollito de canela",
+          "descripcion": null,
+          "precio": 2190
+        },
+        {
+          "nombre": "Waffles americanos",
+          "descripcion": null,
+          "precio": 7990
+        },
+        {
+          "nombre": "Pie de limón",
+          "descripcion": null,
+          "precio": 3890
+        },
+        {
+          "nombre": "Café helado",
+          "descripcion": null,
+          "precio": 3990
+        }
+      ]
+    },
+    {
+      "id": "ensaladas-fajitas",
+      "nombre": "Ensaladas y Fajitas",
+      "titulo_original": "ENSALADAS Y FAJITAS",
+      "pagina": 5,
+      "productos": [
+        {
+          "nombre": "César Pollo",
+          "descripcion": "Lechuga, pechuga de pollo grillada, tomates, crutones, queso parmesano y aderezo César.",
+          "precio": 7490
+        },
+        {
+          "nombre": "Fajita Vegana",
+          "descripcion": "Croquetas veganas, palta, morrón, lechuga, choclo y mayonesa.",
+          "precio": 7990,
+          "vegano": true
+        },
+        {
+          "nombre": "Fajita de Ave",
+          "descripcion": "Pollo, palta, morrón, lechuga, champiñón, choclo y mayonesa.",
+          "precio": 6990
+        },
+        {
+          "nombre": "Fajita de Vacuno",
+          "descripcion": "Vacuno, palta, morrón, lechuga, champiñón, choclo y mayonesa.",
+          "precio": 7490
+        }
+      ]
+    },
+    {
+      "id": "especial-ninos",
+      "nombre": "Especial Niños",
+      "titulo_original": "ESPECIAL NIÑOS",
+      "pagina": 5,
+      "productos": [
+        {
+          "nombre": "Menú Niño",
+          "descripcion": "Pollo, bistec o nuggets, con acompañamiento. (Incluye postre del día).",
+          "precio": 7990,
+          "nombre_original": "Menu Niño"
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas",
+      "nombre": "Hamburguesas",
+      "titulo_original": "HAMBURGUESAS",
+      "seccion_padre": "SALADOS",
+      "pagina": 6,
+      "nota": "EN DELICIOSO PAN DE PAPA + PAPAS FRITAS",
+      "productos": [
+        {
+          "nombre": "Triple Smash Session",
+          "descripcion": "Triple hamburguesa smash, queso cheddar, mermelada de tocino, pepinillos, cebolla crispy, tocino y salsa tasty.",
+          "precio": 12990
+        },
+        {
+          "nombre": "Smash Session",
+          "descripcion": "Doble hamburguesa smash, queso cheddar, mermelada de tocino, pepinillos, cebolla crispy, tocino y salsa tasty.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Clásica Burger",
+          "descripcion": "Doble hamburguesa smash, queso cheddar, tomate, pepinillos, aros de cebolla, lechuga, mermelada de tocino y salsa big mac.",
+          "precio": 9990,
+          "nombre_original": "Clasica Burger"
+        },
+        {
+          "nombre": "Cheese Burger Tocino",
+          "descripcion": "Doble hamburguesa smash, queso cheddar, tocino crocante, salsa big mac.",
+          "precio": 8990
+        },
+        {
+          "nombre": "Hamburguesa Florencia",
+          "descripcion": "Queso cheddar, tocino, cebolla caramelizada, aros de cebolla, salsa big mac y lechuga.",
+          "precio": 10990
+        },
+        {
+          "nombre": "Cheese Burger",
+          "descripcion": "Hamburguesa doble con queso cheddar.",
+          "precio": 6990
+        },
+        {
+          "nombre": "Churrasco Luco",
+          "descripcion": "Churrasco y queso derretido.",
+          "precio": 8990
+        },
+        {
+          "nombre": "Churrasco Italiano",
+          "descripcion": "Churrasco con tomate y palta.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Burger Vegano",
+          "descripcion": "Doble hamburguesa vegana, lechuga, tomate, pepinillo y aros de cebolla.",
+          "precio": 9990,
+          "vegano": true
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "nombre": "Sándwiches",
+      "titulo_original": "SÁNDWICHES",
+      "seccion_padre": "SALADOS",
+      "pagina": 6,
+      "nota": "MECHADAS EN PAN CIABATTA",
+      "productos": [
+        {
+          "nombre": "Mechada Italiana",
+          "descripcion": "Carne mechada acompañada de palta hass recién molida, tomate fresco y mayonesa.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Mechada Luco",
+          "descripcion": "Carne Mechada, cubierta con queso mantecoso derretido.",
+          "precio": 8990
+        },
+        {
+          "nombre": "Mechada Florencia",
+          "descripcion": "Carne mechada cubierta de queso mantecoso derretido, champiñón y choclo.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Planchado",
+          "descripcion": "Jamón pierna y queso gouda en pan molde tostado.",
+          "precio": 6990
+        },
+        {
+          "nombre": "Pollo Palta",
+          "descripcion": "Pollo en trozos servido con palta hass molida y un toque de mayonesa en pan de molde.",
+          "precio": 7990
+        }
+      ]
+    },
+    {
+      "id": "para-compartir",
+      "nombre": "Para Compartir",
+      "titulo_original": "PARA COMPARTIR",
+      "pagina": 7,
+      "productos": [
+        {
+          "nombre": "Tabla 3 Carnes",
+          "descripcion": "Posta rosada, lomo vetado salteado con verduras, pollo marinado con champiñones, porción de papas fritas.",
+          "precio": 25990
+        },
+        {
+          "nombre": "Tabla Florencia",
+          "descripcion": "Ceviche, camarones al ajillo, chicken wings, carne salteada, papas fritas, BBQ y guacamole.",
+          "precio": 25990
+        },
+        {
+          "nombre": "Papas Supremas",
+          "descripcion": "Papas fritas con pollo y vacuno a la crema, choclo y topping de tocino ciboulette.",
+          "precio": 12990
+        },
+        {
+          "nombre": "Mix Quesadillas",
+          "descripcion": "Mix de quesadillas de vacuno, camarón y pollo con mix de queso, morrón y choclo.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Chorrillana",
+          "descripcion": "Cama de papas fritas con pollo, vacuno, 4 huevos fritos y cebolla caramelizada.",
+          "precio": 14990
+        },
+        {
+          "nombre": "Pollitos Fritos",
+          "descripcion": "Pollos fritos acompañados de papas fritas.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Porción de Papas Fritas",
+          "descripcion": "500 gramos de papas fritas.",
+          "precio": 3990
+        },
+        {
+          "nombre": "Empanadas de queso",
+          "descripcion": "Porción de 6 empanadas.",
+          "precio": 4990
+        }
+      ]
+    },
+    {
+      "id": "platos-de-fondo",
+      "nombre": "Platos de Fondo",
+      "titulo_original": "PLATOS DE FONDO",
+      "pagina": 7,
+      "nota": "Transforma cualquiera en a lo pobre POR $ 1.490",
+      "extra": {
+        "nombre": "A lo pobre",
+        "precio_adicional": 1490
+      },
+      "productos": [
+        {
+          "nombre": "Lomo Vetado",
+          "descripcion": "Lomo vetado 300 gr con acompañamiento.",
+          "precio": 13990
+        },
+        {
+          "nombre": "Lomo Salteado",
+          "descripcion": "Trozos de lomo salteados al wok, con cebolla morada, tomate y salsa de soya, acompañado de crujientes papas fritas y arroz graneado.",
+          "precio": 13990
+        },
+        {
+          "nombre": "Salmón",
+          "descripcion": "Trozo de salmón 300 gr, con acompañamiento.",
+          "precio": 13990
+        },
+        {
+          "nombre": "Supremo a la plancha",
+          "descripcion": "Pechuga de pollo deshuesada, cocida a la plancha con acompañamiento.",
+          "precio": 9990
+        },
+        {
+          "nombre": "Ceviche Mixto",
+          "descripcion": "Reineta, salmón, camarón, choclo peruano, cebolla morada, cancha y palta.",
+          "precio": 13990
+        }
+      ]
+    },
+    {
+      "id": "whisky",
+      "nombre": "Whisky",
+      "titulo_original": "WHISKY",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Johnnie Walker Red",
+          "precio": 5690,
+          "nombre_original": "Johnnie Red"
+        },
+        {
+          "nombre": "Johnnie Walker Black",
+          "precio": 7490,
+          "nombre_original": "Johnnie Black"
+        },
+        {
+          "nombre": "Johnnie Walker Double Black",
+          "precio": 10990,
+          "nombre_original": "Johnnie Double Black"
+        },
+        {
+          "nombre": "Johnnie Walker Blue Label",
+          "precio": 39990,
+          "nombre_original": "Johnnie Blue Label"
+        },
+        {
+          "nombre": "Chivas 12",
+          "precio": 7490
+        },
+        {
+          "nombre": "Chivas 18",
+          "precio": 13990
+        },
+        {
+          "nombre": "Jack Daniel's 7",
+          "precio": 6490,
+          "nombre_original": "Jack Daniels 7"
+        },
+        {
+          "nombre": "Jack Daniel's Apple",
+          "precio": 6490,
+          "nombre_original": "Jack Daniels Apple"
+        },
+        {
+          "nombre": "Jack Daniel's Honey",
+          "precio": 6490,
+          "nombre_original": "Jack Daniels Honey"
+        }
+      ]
+    },
+    {
+      "id": "destilados",
+      "nombre": "Destilados",
+      "titulo_original": "DESTILADOS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Mistral 35°",
+          "precio": 3990
+        },
+        {
+          "nombre": "Mistral Nobel 40°",
+          "precio": 5490
+        },
+        {
+          "nombre": "Gin Beefeater",
+          "precio": 5990
+        },
+        {
+          "nombre": "Havana Especial",
+          "precio": 5490
+        },
+        {
+          "nombre": "Pisco Bou Variedades",
+          "precio": 8990
+        }
+      ]
+    },
+    {
+      "id": "tequila",
+      "nombre": "Tequila",
+      "titulo_original": "TEQUILA",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Corto de Tequila J. Cuervo",
+          "precio": 2490
+        }
+      ]
+    },
+    {
+      "id": "vinos",
+      "nombre": "Vinos",
+      "titulo_original": "VINOS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Castillo de Molina",
+          "subcategoria": "Botellas",
+          "precio": 13990
+        },
+        {
+          "nombre": "Miguel Torres",
+          "subcategoria": "Botellas",
+          "precio": 17990
+        },
+        {
+          "nombre": "Toro de Piedra",
+          "subcategoria": "Botellas",
+          "precio": 16990
+        },
+        {
+          "nombre": "Copa de Vino",
+          "precio": 4290
+        }
+      ]
+    },
+    {
+      "id": "licores",
+      "nombre": "Licores",
+      "titulo_original": "LICORES",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Fernet",
+          "precio": 5390
+        },
+        {
+          "nombre": "Drambuie",
+          "precio": 5890
+        },
+        {
+          "nombre": "Baileys",
+          "precio": 6190
+        },
+        {
+          "nombre": "Jägermeister",
+          "precio": 6190,
+          "nombre_original": "Jagger"
+        },
+        {
+          "nombre": "Corto de Amaretto",
+          "precio": 2590
+        }
+      ]
+    },
+    {
+      "id": "cervezas",
+      "nombre": "Cervezas",
+      "titulo_original": "CERVEZAS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8,
+      "productos": [
+        {
+          "nombre": "Torobayo 500 cc",
+          "precio": 4990
+        },
+        {
+          "nombre": "Austral Calafate 500 cc",
+          "precio": 4990
+        },
+        {
+          "nombre": "Kunstmann Torobayo",
+          "precio": 3990
+        },
+        {
+          "nombre": "Austral Calafate",
+          "precio": 3990
+        },
+        {
+          "nombre": "Royal",
+          "precio": 3490
+        },
+        {
+          "nombre": "Heineken",
+          "precio": 3490
+        },
+        {
+          "nombre": "Sin Alcohol",
+          "precio": 3490
+        }
+      ],
+      "extras": [
+        {
+          "nombre": "Chelada",
+          "precio_adicional": 990
+        },
+        {
+          "nombre": "Michelada",
+          "precio_adicional": 1290
+        }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "nombre": "Cocktails",
+      "titulo_original": "COCKTAILS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 9,
+      "productos": [
+        {
+          "nombre": "Mojito Cubano",
+          "precio": 4990
+        },
+        {
+          "nombre": "Mojito Sabores",
+          "precio": 5490
+        },
+        {
+          "nombre": "Ramazzotti",
+          "precio": 5990,
+          "nombre_original": "Ramazzoti"
+        },
+        {
+          "nombre": "Aperol",
+          "precio": 5990
+        },
+        {
+          "nombre": "Tropical Gin",
+          "precio": 6490
+        },
+        {
+          "nombre": "Daiquiri Sabores",
+          "precio": 5490,
+          "nombre_original": "Daikiri Sabores"
+        },
+        {
+          "nombre": "Piña Colada",
+          "precio": 5790
+        },
+        {
+          "nombre": "Tequila Margarita",
+          "precio": 5490
+        },
+        {
+          "nombre": "Tom Collins",
+          "precio": 4990
+        },
+        {
+          "nombre": "Pisco Sour",
+          "precio": 4490
+        },
+        {
+          "nombre": "Saltamontes",
+          "precio": 5690
+        },
+        {
+          "nombre": "Amaretto Sour",
+          "precio": 4490
+        },
+        {
+          "nombre": "Florencia Sour",
+          "precio": 4990
+        },
+        {
+          "nombre": "Sangría",
+          "precio": 4990
+        }
+      ]
+    },
+    {
+      "id": "sin-alcohol",
+      "nombre": "Sin Alcohol",
+      "titulo_original": "SIN ALCOHOL",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 9,
+      "productos": [
+        {
+          "nombre": "Agua Mineral",
+          "precio": 2190
+        },
+        {
+          "nombre": "Bebida en Lata",
+          "precio": 2190
+        },
+        {
+          "nombre": "Limonada Menta/Jengibre",
+          "precio": 3990,
+          "nombre_original": "Limonada Menta/Gengibre"
+        },
+        {
+          "nombre": "Jugo Natural",
+          "precio": 3990
+        },
+        {
+          "nombre": "Limonada Variedades",
+          "precio": 4190
+        },
+        {
+          "nombre": "Energética",
+          "precio": 2990,
+          "nombre_original": "Energetica"
+        }
+      ]
+    },
+    {
+      "id": "happy-hour",
+      "nombre": "Happy Hour",
+      "titulo_original": "HAPPY Hour 2X",
+      "pagina": 10,
+      "tipo": "promocion",
+      "productos": [
+        {
+          "nombre": "Ramazzotti",
+          "promo": "2x",
+          "precio": 8990,
+          "nombre_original": "Ramazzoti"
+        },
+        {
+          "nombre": "Aperol",
+          "promo": "2x",
+          "precio": 8990
+        },
+        {
+          "nombre": "Mojito Cubano",
+          "promo": "2x",
+          "precio": 7990
+        },
+        {
+          "nombre": "Mojito Sabores",
+          "promo": "2x",
+          "precio": 8490
+        },
+        {
+          "nombre": "Tropical Gin",
+          "promo": "2x",
+          "precio": 9990
+        },
+        {
+          "nombre": "Mistral 35 + 1 Bebida",
+          "promo": "2x",
+          "precio": 6290
+        },
+        {
+          "nombre": "Michelada 330 cc",
+          "descripcion": "Heineken, Corona o Royal.",
+          "promo": "2x",
+          "precio": 5990,
+          "nombre_original": "Michelada 330cc"
+        },
+        {
+          "nombre": "Sour Variedades",
+          "promo": "2x",
+          "precio": 7490
+        }
+      ]
+    }
+  ],
+  "observaciones": [
+    "Los nombres y descripciones fueron corregidos ortográficamente respecto al PDF (Espresso, Cappuccino, texturizada, Orange Coffee, manjar, Jengibre, Daiquiri, Ramazzotti, Jägermeister, Jack Daniel's, Johnnie Walker, etc.). Cuando cambió el nombre de un producto, el texto original del PDF se conserva en 'nombre_original'. Los títulos de categoría corregidos: HAMBURGUESAS, BRUNCH Y BOLLERÍA, SÁNDWICHES.",
+    "Helados Rozzeto usa formato '$3600' sin punto de miles; se normalizó a entero.",
+    "Tabla 3 Carnes aparece como '25.990' sin signo $; se asume CLP.",
+    "Mechada Florencia aparece como '$9990' sin punto; normalizado a 9990.",
+    "Mojito Cubano en Happy Hour aparece como '2X 7.990' sin signo $.",
+    "'SALADOS' (p.6) y 'BEBESTIBLES' (p.8-9) son secciones padre que agrupan subcategorías; se registraron en 'seccion_padre'.",
+    "La textura de papel arrugado del fondo es una imagen raster de 1400×1400 px en escala de grises; para web se puede reemplazar por un color plano #faeeee o usar una textura similar con blend-mode multiply sobre #fff2f2.",
+    "El isotipo (círculo fucsia con F y grano de café) está embebido como imagen raster de 246×240 px; conviene pedir el vector original para la web."
+  ]
+}

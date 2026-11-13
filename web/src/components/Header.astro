@@ -1,0 +1,95 @@
+---
+import { secciones } from "../lib/menu";
+---
+
+<header class="top">
+  <div class="top__brand">
+    <img class="top__logo" src="/img/logo_florencia.png" width="48" height="48" alt="" />
+    <div>
+      <h1 class="top__name">Florencia</h1>
+      <p class="top__tag">Restaurante · Bar · Cafetería</p>
+    </div>
+  </div>
+</header>
+
+<nav class="cats" aria-label="Categorías de la carta">
+  <ul class="cats__list" data-cats>
+    {secciones.map((s) => (
+      <li><a class="cats__chip" href={`#${s.id}`} data-chip={s.id}>{s.corto}</a></li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .top {
+    background: var(--fucsia);
+    color: var(--white);
+    padding: 20px var(--gutter) 12px;
+  }
+  .top__brand {
+    display: flex; align-items: center; gap: 12px;
+    max-width: var(--sheet-max); margin-inline: auto;
+  }
+  .top__logo { width: 48px; height: 48px; border-radius: 50%; flex: none; }
+  .top__name {
+    font-family: var(--font-display); font-weight: 400;
+    font-size: var(--t-xl); line-height: 1; letter-spacing: -0.01em;
+  }
+  .top__tag { font-size: var(--t-xs); opacity: 0.92; margin-top: 4px; letter-spacing: 0.02em; }
+
+  .cats {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--fucsia);
+    padding: 8px 0 10px;
+  }
+  .cats__list {
+    display: flex; gap: 8px;
+    overflow-x: auto; scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    padding-inline: var(--gutter);
+    max-width: calc(var(--sheet-max) + 2 * var(--gutter)); margin-inline: auto;
+  }
+  .cats__list::-webkit-scrollbar { display: none; }
+  .cats__list li { flex: none; scroll-snap-align: start; }
+  .cats__chip {
+    display: inline-flex; align-items: center;
+    min-height: 40px; padding: 0 14px;
+    background: var(--fucsia-deep); color: var(--white);
+    border-radius: var(--radius);
+    font-weight: 500; font-size: var(--t-s); text-decoration: none; white-space: nowrap;
+    transition: background-color 160ms, color 160ms, transform 120ms;
+  }
+  .cats__chip:active { transform: scale(0.96); }
+  .cats__chip.is-active { background: var(--white); color: var(--fucsia-deep); }
+  @media (min-width: 761px) {
+    .top { padding-top: 32px; }
+    .top__logo { width: 56px; height: 56px; }
+    .cats__list { flex-wrap: wrap; overflow: visible; }
+  }
+</style>
+
+<script>
+  // Marca la categoría visible en la barra y la mantiene a la vista.
+  const chips = [...document.querySelectorAll<HTMLAnchorElement>("[data-chip]")];
+  const list = document.querySelector<HTMLElement>("[data-cats]");
+  const sections = chips.map((c) => document.getElementById(c.dataset.chip!)).filter(Boolean) as HTMLElement[];
+  let current = "";
+  const setActive = (id: string) => {
+    if (id === current) return;
+    current = id;
+    for (const c of chips) {
+      const on = c.dataset.chip === id;
+      c.classList.toggle("is-active", on);
+      if (on && list) {
+        const r = c.getBoundingClientRect(), lr = list.getBoundingClientRect();
+        if (r.left < lr.left || r.right > lr.right) c.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+      }
+    }
+  };
+  const io = new IntersectionObserver((entries) => {
+    const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+    if (visible[0]) setActive((visible[0].target as HTMLElement).id);
+  }, { rootMargin: "-30% 0px -60% 0px", threshold: 0 });
+  sections.forEach((s) => io.observe(s));
+  if (sections[0]) setActive(sections[0].id);
+</script>

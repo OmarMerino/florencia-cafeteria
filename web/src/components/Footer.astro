@@ -1,0 +1,26 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__name">Florencia</p>
+    <p class="foot__tag">Restaurante · Bar · Cafetería</p>
+    <ul class="foot__links">
+      <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+      <li><span class="foot__pending">Dirección por confirmar</span></li>
+    </ul>
+    <p class="foot__note">Precios en pesos chilenos. © {year} Florencia.</p>
+  </div>
+</footer>
+
+<style>
+  .foot { background: var(--fucsia); color: var(--white); padding: 24px var(--gutter) 40px; }
+  .foot__inner { max-width: var(--sheet-max); margin-inline: auto; display: grid; gap: 4px; }
+  .foot__name { font-family: var(--font-display); font-size: var(--t-l); line-height: 1; }
+  .foot__tag { font-size: var(--t-xs); opacity: 0.92; }
+  .foot__links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; font-weight: 500; }
+  .foot__links a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .foot__pending { opacity: 0.8; }
+  .foot__note { font-size: var(--t-xs); opacity: 0.85; margin-top: 12px; }
+</style>
