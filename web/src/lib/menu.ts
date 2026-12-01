@@ -1,4 +1,15 @@
 import carta from "../data/carta.json";
+import sitioData from "../data/sitio.json";
+
+/** Datos generales del negocio (editables en Pages CMS → "Datos del local"). */
+export const sitio = sitioData as {
+  nombre: string;
+  tagline: string;
+  descripcion_seo: string;
+  instagram?: string;
+  direccion?: string;
+  nota_pie?: string;
+};
 
 export type Variante = { nombre: string; precio: number };
 export type Producto = {
@@ -25,7 +36,9 @@ export type Categoria = {
   productos: Producto[];
 };
 
-export const categorias = carta.categorias as Categoria[];
+export const categorias = (carta.categorias as Categoria[])
+  .filter((c) => c && c.id)
+  .map((c) => ({ ...c, productos: (c.productos ?? []).filter((p) => p && p.nombre) }));
 export const meta = carta.meta;
 export const byId = Object.fromEntries(categorias.map((c) => [c.id, c]));
 
@@ -34,8 +47,16 @@ export const clp = (n: number) => "$" + n.toLocaleString("es-CL");
 export const PLACEHOLDER = "/img/placeholder.svg";
 export const imagenDe = (p: Producto) => p.imagen || PLACEHOLDER;
 
-/** Secciones de la carta online, en el orden de la carta impresa. */
-export const secciones: { id: string; nombre: string; corto: string; cats: string[] }[] = [
+/** Precio mínimo entre variantes, o null si no hay variantes con precio. */
+export const precioDesde = (p: Producto) => {
+  const precios = (p.variantes ?? []).map((v) => v.precio).filter((n) => typeof n === "number" && n > 0);
+  return precios.length ? Math.min(...precios) : null;
+};
+
+type Seccion = { id: string; nombre: string; corto: string; cats: string[] };
+
+/** Agrupación de categorías en la carta online, en el orden de la carta impresa. */
+const seccionesBase: Seccion[] = [
   { id: "cafeteria", nombre: "Cafetería", corto: "Cafetería", cats: ["bebidas-calientes", "infusiones", "cafeteria-helada", "smoothies-batidos"] },
   { id: "desayunos", nombre: "Desayunos", corto: "Desayunos", cats: ["desayunos", "tostadas-huevos", "brunch-bolleria"] },
   { id: "dulces", nombre: "Dulces y antojos", corto: "Dulces", cats: ["dulces-antojos"] },
@@ -47,6 +68,16 @@ export const secciones: { id: string; nombre: string; corto: string; cats: strin
   { id: "bar", nombre: "Bar", corto: "Bar", cats: ["cocktails", "cervezas", "vinos", "whisky", "destilados", "tequila", "licores", "sin-alcohol"] },
   { id: "happy-hour", nombre: "Happy hour 2x", corto: "Happy hour", cats: ["happy-hour"] },
 ];
+
+/**
+ * Secciones finales: se omiten categorías borradas desde el CMS, y las categorías
+ * nuevas (que no están en seccionesBase) aparecen al final como sección propia.
+ */
+const asignadas = new Set(seccionesBase.flatMap((s) => s.cats));
+export const secciones: Seccion[] = [
+  ...seccionesBase.map((s) => ({ ...s, cats: s.cats.filter((id) => byId[id]?.productos.length) })),
+  ...categorias.filter((c) => !asignadas.has(c.id) && c.productos.length).map((c) => ({ id: c.id, nombre: c.nombre, corto: c.nombre, cats: [c.id] })),
+].filter((s) => s.cats.length > 0);
 
 export const totalProductos = categorias.reduce((n, c) => n + c.productos.length, 0);
 

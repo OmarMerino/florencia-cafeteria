@@ -1,5 +1,5 @@
 ---
-import { secciones, byId, clp, imagenDe, textoBusqueda, totalProductos } from "../lib/menu";
+import { secciones, byId, clp, imagenDe, precioDesde, textoBusqueda, totalProductos } from "../lib/menu";
 ---
 
 <main class="sheet" id="carta">
@@ -22,7 +22,8 @@ import { secciones, byId, clp, imagenDe, textoBusqueda, totalProductos } from ".
             <ul class="items">
               {c.productos.map((p) => {
                 const img = imagenDe(p);
-                const precio = p.precio ? clp(p.precio) : p.variantes ? `desde ${clp(Math.min(...p.variantes.map((v) => v.precio)))}` : "";
+                const desde = precioDesde(p);
+                const precio = p.precio ? clp(p.precio) : desde ? `desde ${clp(desde)}` : "";
                 return (
                   <li class="item" data-item data-text={textoBusqueda(p, c)}>
                     <button
@@ -46,7 +47,7 @@ import { secciones, byId, clp, imagenDe, textoBusqueda, totalProductos } from ".
                         {p.precio && <span class="item__price">{p.promo ? `2 × ${clp(p.precio)}` : clp(p.precio)}</span>}
                       </div>
                       {p.descripcion && <p class="item__desc">{p.descripcion}</p>}
-                      {p.variantes && (
+                      {p.variantes && p.variantes.length > 0 && (
                         <ul class="variants">
                           {p.variantes.map((v) => (
                             <li><span>{v.nombre}</span><span class="item__price">{clp(v.precio)}</span></li>
@@ -58,8 +59,8 @@ import { secciones, byId, clp, imagenDe, textoBusqueda, totalProductos } from ".
                 );
               })}
             </ul>
-            {c.extra && <p class="cat__extra">{c.extra.nombre}: cualquiera por {clp(c.extra.precio_adicional)} más.</p>}
-            {c.extras && (
+            {c.extra?.nombre && c.extra.precio_adicional && <p class="cat__extra">{c.extra.nombre}: cualquiera por {clp(c.extra.precio_adicional)} más.</p>}
+            {c.extras && c.extras.length > 0 && (
               <ul class="extras">
                 {c.extras.map((e) => (<li><span>{e.nombre}</span><span class="item__price">+{clp(e.precio_adicional)}</span></li>))}
               </ul>

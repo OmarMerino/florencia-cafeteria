@@ -1,0 +1,186 @@
+# Configuración de Pages CMS (https://pagescms.org)
+# Edita la carta y los datos del local sin tocar código.
+# Cada cambio guardado en el CMS es un commit en GitHub.
+
+media:
+  - name: productos
+    label: Fotos de productos
+    input: web/public/img/productos
+    output: /img/productos
+    categories: [image]
+    rename: safe
+
+settings:
+  content:
+    # carta.json trae datos que el CMS no muestra (meta, lineamientos_graficos,
+    # observaciones). Con merge se conservan al guardar.
+    merge: true
+
+content:
+  - name: carta
+    label: Carta
+    type: file
+    path: web/src/data/carta.json
+    format: json
+    operations:
+      rename: false
+      delete: false
+    fields:
+      - name: categorias
+        label: Categorías
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nombre}"
+        fields:
+          - name: id
+            label: ID
+            type: string
+            required: true
+            pattern:
+              regex: '^[a-z0-9-]+$'
+              message: Solo minúsculas, números y guiones (ej. postres-frios)
+            description: No lo cambies en categorías existentes; la página lo usa para ubicar la categoría. Las categorías nuevas aparecen al final de la carta.
+          - name: nombre
+            label: Nombre
+            type: string
+            required: true
+          - name: nota
+            label: Nota
+            type: text
+            description: Texto opcional bajo el título (ej. "Incluyen café o té").
+          - name: productos
+            label: Productos
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{nombre}"
+            fields:
+              - name: nombre
+                label: Nombre
+                type: string
+                required: true
+              - name: descripcion
+                label: Descripción
+                type: text
+              - name: precio
+                label: Precio (CLP)
+                type: number
+                description: Sin puntos ni signo $ (ej. 4990). Déjalo vacío si el producto tiene variantes.
+                options:
+                  min: 0
+              - name: variantes
+                label: Variantes (tamaños, sabores…)
+                type: object
+                list: true
+                fields:
+                  - name: nombre
+                    label: Nombre
+                    type: string
+                    required: true
+                  - name: precio
+                    label: Precio (CLP)
+                    type: number
+                    required: true
+                    options:
+                      min: 0
+              - name: imagen
+                label: Foto
+                type: image
+                options:
+                  media: productos
+              - name: vegano
+                label: Vegano
+                type: boolean
+              - name: promo
+                label: Promoción
+                type: select
+                options:
+                  values:
+                    - { value: 2x, label: "2 × precio (happy hour)" }
+              - name: subcategoria
+                label: Subcategoría
+                type: string
+              - name: nombre_original
+                label: Nombre en la carta impresa
+                type: string
+                description: Opcional. También se usa en el buscador.
+          - name: extra
+            label: Extra para toda la categoría
+            type: object
+            description: Ej. "A lo pobre" por $1.490 adicional.
+            fields:
+              - name: nombre
+                label: Nombre
+                type: string
+              - name: precio_adicional
+                label: Precio adicional (CLP)
+                type: number
+                options:
+                  min: 0
+          - name: extras
+            label: Extras con precio
+            type: object
+            list: true
+            fields:
+              - name: nombre
+                label: Nombre
+                type: string
+                required: true
+              - name: precio_adicional
+                label: Precio adicional (CLP)
+                type: number
+                required: true
+                options:
+                  min: 0
+          # Datos de la carta impresa: se guardan pero no se editan.
+          - name: titulo_original
+            type: string
+            hidden: true
+          - name: seccion_padre
+            type: string
+            hidden: true
+          - name: pagina
+            type: number
+            hidden: true
+          - name: tipo
+            type: string
+            hidden: true
+
+  - name: sitio
+    label: Datos del local
+    type: file
+    path: web/src/data/sitio.json
+    format: json
+    operations:
+      rename: false
+      delete: false
+    fields:
+      - name: nombre
+        label: Nombre del local
+        type: string
+        required: true
+      - name: tagline
+        label: Bajada
+        type: string
+        description: Aparece bajo el nombre (ej. "Restaurante · Bar · Cafetería").
+      - name: descripcion_seo
+        label: Descripción para Google
+        type: text
+        options:
+          maxlength: 160
+      - name: instagram
+        label: Enlace de Instagram
+        type: string
+        pattern:
+          regex: '^(https://.*)?$'
+          message: Debe empezar con https://
+      - name: direccion
+        label: Dirección
+        type: string
+        description: Si queda vacía, el pie dice "Dirección por confirmar".
+      - name: nota_pie
+        label: Nota del pie de página
+        type: string
