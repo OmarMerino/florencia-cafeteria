@@ -283,12 +283,20 @@
       "iconos": "Hoja verde (#77a740/#acd137) para opciones veganas; emoji de helado junto a 'Helados Rozzeto'"
     }
   },
+  "observaciones": [
+    "Los nombres y descripciones fueron corregidos ortográficamente respecto al PDF (Espresso, Cappuccino, texturizada, Orange Coffee, manjar, Jengibre, Daiquiri, Ramazzotti, Jägermeister, Jack Daniel's, Johnnie Walker, etc.). Cuando cambió el nombre de un producto, el texto original del PDF se conserva en 'nombre_original'. Los títulos de categoría corregidos: HAMBURGUESAS, BRUNCH Y BOLLERÍA, SÁNDWICHES.",
+    "Helados Rozzeto usa formato '$3600' sin punto de miles; se normalizó a entero.",
+    "Tabla 3 Carnes aparece como '25.990' sin signo $; se asume CLP.",
+    "Mechada Florencia aparece como '$9990' sin punto; normalizado a 9990.",
+    "Mojito Cubano en Happy Hour aparece como '2X 7.990' sin signo $.",
+    "'SALADOS' (p.6) y 'BEBESTIBLES' (p.8-9) son secciones padre que agrupan subcategorías; se registraron en 'seccion_padre'.",
+    "La textura de papel arrugado del fondo es una imagen raster de 1400×1400 px en escala de grises; para web se puede reemplazar por un color plano #faeeee o usar una textura similar con blend-mode multiply sobre #fff2f2.",
+    "El isotipo (círculo fucsia con F y grano de café) está embebido como imagen raster de 246×240 px; conviene pedir el vector original para la web."
+  ],
   "categorias": [
     {
       "id": "bebidas-calientes",
       "nombre": "Bebidas Calientes",
-      "titulo_original": "BEBIDAS CALIENTES",
-      "pagina": 2,
       "productos": [
         {
           "nombre": "Espresso",
@@ -303,6 +311,7 @@
               "precio": 2990
             }
           ],
+          "vegano": false,
           "nombre_original": "Expresso"
         },
         {
@@ -317,220 +326,295 @@
               "nombre": "Doble",
               "precio": 3490
             }
-          ]
+          ],
+          "vegano": false
         },
         {
           "nombre": "Americano",
           "descripcion": "Shot de café espresso diluido en agua caliente.",
-          "precio": 2990
+          "precio": 2990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Cappuccino",
           "descripcion": "Shot de café, con leche texturizada.",
           "precio": 3490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Capuccino"
         },
         {
           "nombre": "Cappuccino Sabores",
           "descripcion": "El clásico cappuccino más una base de syrup de sabor a elección.",
           "precio": 3690,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Capuccino Sabores"
         },
         {
           "nombre": "Latte",
           "descripcion": "Dosis de espresso, mezclado con una gran cantidad de leche texturizada.",
-          "precio": 3590
+          "precio": 3590,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Café irlandés",
           "descripcion": "Café espresso combinado con whisky irlandés, goma y una capa suave de crema chantilly.",
           "precio": 4290,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Cafe irlandes"
         },
         {
           "nombre": "Chocolate Caliente",
           "descripcion": "Mezcla de cacao, chocolate y leche, generando textura y cremosidad.",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Chocolate Caliente Blanco",
           "descripcion": "Hecho en base a chocolate blanco y leche.",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Moka",
           "descripcion": "Dosis de espresso, leche vaporizada y chocolate.",
-          "precio": 4290
+          "precio": 4290,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Chai Latte",
           "descripcion": "Té chai con una mezcla de especias aromáticas y leche texturizada.",
-          "precio": 4290
+          "precio": 4290,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Matcha Latte",
           "descripcion": "Clásico té verde matcha con leche vaporizada y un shot de café espresso.",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Ristretto",
           "descripcion": "Una versión más concentrada del espresso.",
-          "precio": 2190
+          "precio": 2190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Caramel Macchiato",
           "descripcion": "Base de caramelo con espresso, y leche texturizada.",
-          "precio": 4290
+          "precio": 4290,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "BEBIDAS CALIENTES",
+      "pagina": 2
     },
     {
       "id": "infusiones",
       "nombre": "Infusiones",
-      "titulo_original": "INFUSIONES",
-      "pagina": 3,
       "productos": [
         {
           "nombre": "Té Sabores",
           "descripcion": "Variedad del día.",
-          "precio": 2190
+          "precio": 2190,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "INFUSIONES",
+      "pagina": 3
     },
     {
       "id": "cafeteria-helada",
       "nombre": "Cafetería Helada",
-      "titulo_original": "CAFETERÍA HELADA",
-      "pagina": 3,
       "productos": [
         {
           "nombre": "Ice Latte",
           "descripcion": "Shot de espresso con abundante leche fría y hielo.",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Orange Coffee",
           "descripcion": "Doble Shot de espresso servido sobre jugo de naranja y hielo.",
           "precio": 3990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Orange Coffe"
         },
         {
           "nombre": "Ice Tea Sabores",
           "descripcion": "Refrescante ice tea en variedades.",
-          "precio": 3690
+          "precio": 3690,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Ice Cappuccino",
           "descripcion": "Doble espresso, leche texturizada más hielo.",
           "precio": 3990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Ice Capuccino"
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "CAFETERÍA HELADA",
+      "pagina": 3
     },
     {
       "id": "smoothies-batidos",
       "nombre": "Smoothies y Batidos",
-      "titulo_original": "SMOOTHIES Y BATIDOS",
-      "pagina": 3,
       "productos": [
         {
           "nombre": "Smoothie Frambuesa",
           "descripcion": "Batido de frambuesa con leche, con leve toque dulce.",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Smoothie Frutilla",
           "descripcion": "Batido de frutilla con leche, con leve toque dulce.",
-          "precio": 4190
+          "precio": 4190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Leche con Plátano",
           "descripcion": "Plátano batido con leche, con leve toque dulce.",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "SMOOTHIES Y BATIDOS",
+      "pagina": 3
     },
     {
       "id": "desayunos",
       "nombre": "Desayunos",
-      "titulo_original": "DESAYUNOS",
-      "pagina": 4,
       "nota": "INCLUYEN: Café americano, cortado o té y jugo natural.",
       "productos": [
         {
           "nombre": "En casa",
           "descripcion": "Huevos revueltos con tomate, tostadas, queso, jamón, mantequilla y mermelada.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Americano",
           "descripcion": "Huevos revueltos con tocino, mantequilla, mermelada, rollito de canela o donuts.",
-          "precio": 10490
+          "precio": 10490,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "DESAYUNOS",
+      "pagina": 4
     },
     {
       "id": "tostadas-huevos",
       "nombre": "Tostadas y Huevos",
-      "titulo_original": "TOSTADAS Y HUEVOS",
-      "pagina": 4,
       "productos": [
         {
           "nombre": "Tostadas con mermelada",
           "descripcion": "Tostadas con un pocillo de mermelada.",
-          "precio": 3590
+          "precio": 3590,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Tostadas con palta",
           "descripcion": "Tostadas con un pocillo de palta.",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Omelette",
           "descripcion": "Jamón, queso y tomate + tostadas.",
-          "precio": 5490
+          "precio": 5490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Paila de huevo",
           "descripcion": "Huevo revuelto con jamón y tostadas.",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "TOSTADAS Y HUEVOS",
+      "pagina": 4
     },
     {
       "id": "brunch-bolleria",
       "nombre": "Brunch y Bollería",
-      "titulo_original": "BRUNCH Y BOLLERÍA",
-      "pagina": 4,
       "productos": [
         {
           "nombre": "Croissant Jamón, Queso & Crema",
           "descripcion": "Croissant relleno de jamón pierna, queso mantecoso y un toque suave de crema.",
           "precio": 4490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Croissant Jamon, Queso & Crema"
         },
         {
           "nombre": "Croissant Dulce (Manjar)",
           "descripcion": "Masa de hoja francesa, rellena con manjar.",
-          "precio": 3490
+          "precio": 3490,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "BRUNCH Y BOLLERÍA",
+      "pagina": 4
     },
     {
       "id": "dulces-antojos",
       "nombre": "Dulces y Antojos",
-      "titulo_original": "DULCES Y ANTOJOS",
-      "pagina": 5,
       "productos": [
         {
           "nombre": "Volcán de chocolate",
           "descripcion": "+ 1 bola de helado.",
-          "precio": 5990
+          "precio": 5990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Brownie chocolate",
           "descripcion": "+ 1 bola de helado.",
-          "precio": 5990
+          "precio": 5990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Helados Rozzeto",
@@ -548,459 +632,624 @@
               "nombre": "3 Sabores",
               "precio": 5300
             }
-          ]
+          ],
+          "vegano": false
         },
         {
           "nombre": "Churros",
           "descripcion": "8 Churros + salsa de manjar y nutella.",
-          "precio": 5990
+          "precio": 5990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Trozo de torta",
           "descripcion": "Consultar por tortas disponibles del día.",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Torta amor",
           "descripcion": null,
-          "precio": 4390
+          "precio": 4390,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Donuts rellenos",
           "descripcion": null,
-          "precio": 1990
+          "precio": 1990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Rollito de canela",
           "descripcion": null,
-          "precio": 2190
+          "precio": 2190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Waffles americanos",
           "descripcion": null,
-          "precio": 7990
+          "precio": 7990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Pie de limón",
           "descripcion": null,
-          "precio": 3890
+          "precio": 3890,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Café helado",
           "descripcion": null,
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "DULCES Y ANTOJOS",
+      "pagina": 5
     },
     {
       "id": "ensaladas-fajitas",
       "nombre": "Ensaladas y Fajitas",
-      "titulo_original": "ENSALADAS Y FAJITAS",
-      "pagina": 5,
       "productos": [
         {
           "nombre": "César Pollo",
           "descripcion": "Lechuga, pechuga de pollo grillada, tomates, crutones, queso parmesano y aderezo César.",
-          "precio": 7490
+          "precio": 7490,
+          "variantes": [],
+          "imagen": "/img/productos/ce1a9f98-b287-471f-8a95-5ba70720f561.png",
+          "vegano": false
         },
         {
           "nombre": "Fajita Vegana",
           "descripcion": "Croquetas veganas, palta, morrón, lechuga, choclo y mayonesa.",
           "precio": 7990,
+          "variantes": [],
           "vegano": true
         },
         {
           "nombre": "Fajita de Ave",
           "descripcion": "Pollo, palta, morrón, lechuga, champiñón, choclo y mayonesa.",
-          "precio": 6990
+          "precio": 6990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Fajita de Vacuno",
           "descripcion": "Vacuno, palta, morrón, lechuga, champiñón, choclo y mayonesa.",
-          "precio": 7490
+          "precio": 7490,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "ENSALADAS Y FAJITAS",
+      "pagina": 5
     },
     {
       "id": "especial-ninos",
       "nombre": "Especial Niños",
-      "titulo_original": "ESPECIAL NIÑOS",
-      "pagina": 5,
       "productos": [
         {
           "nombre": "Menú Niño",
           "descripcion": "Pollo, bistec o nuggets, con acompañamiento. (Incluye postre del día).",
           "precio": 7990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Menu Niño"
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "ESPECIAL NIÑOS",
+      "pagina": 5
     },
     {
       "id": "hamburguesas",
       "nombre": "Hamburguesas",
-      "titulo_original": "HAMBURGUESAS",
-      "seccion_padre": "SALADOS",
-      "pagina": 6,
       "nota": "EN DELICIOSO PAN DE PAPA + PAPAS FRITAS",
       "productos": [
         {
           "nombre": "Triple Smash Session",
           "descripcion": "Triple hamburguesa smash, queso cheddar, mermelada de tocino, pepinillos, cebolla crispy, tocino y salsa tasty.",
-          "precio": 12990
+          "precio": 12990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Smash Session",
           "descripcion": "Doble hamburguesa smash, queso cheddar, mermelada de tocino, pepinillos, cebolla crispy, tocino y salsa tasty.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Clásica Burger",
           "descripcion": "Doble hamburguesa smash, queso cheddar, tomate, pepinillos, aros de cebolla, lechuga, mermelada de tocino y salsa big mac.",
           "precio": 9990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Clasica Burger"
         },
         {
           "nombre": "Cheese Burger Tocino",
           "descripcion": "Doble hamburguesa smash, queso cheddar, tocino crocante, salsa big mac.",
-          "precio": 8990
+          "precio": 8990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Hamburguesa Florencia",
           "descripcion": "Queso cheddar, tocino, cebolla caramelizada, aros de cebolla, salsa big mac y lechuga.",
-          "precio": 10990
+          "precio": 10990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Cheese Burger",
           "descripcion": "Hamburguesa doble con queso cheddar.",
-          "precio": 6990
+          "precio": 6990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Churrasco Luco",
           "descripcion": "Churrasco y queso derretido.",
-          "precio": 8990
+          "precio": 8990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Churrasco Italiano",
           "descripcion": "Churrasco con tomate y palta.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Burger Vegano",
           "descripcion": "Doble hamburguesa vegana, lechuga, tomate, pepinillo y aros de cebolla.",
           "precio": 9990,
+          "variantes": [],
           "vegano": true
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "HAMBURGUESAS",
+      "seccion_padre": "SALADOS",
+      "pagina": 6
     },
     {
       "id": "sandwiches",
       "nombre": "Sándwiches",
-      "titulo_original": "SÁNDWICHES",
-      "seccion_padre": "SALADOS",
-      "pagina": 6,
       "nota": "MECHADAS EN PAN CIABATTA",
       "productos": [
         {
           "nombre": "Mechada Italiana",
           "descripcion": "Carne mechada acompañada de palta hass recién molida, tomate fresco y mayonesa.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Mechada Luco",
           "descripcion": "Carne Mechada, cubierta con queso mantecoso derretido.",
-          "precio": 8990
+          "precio": 8990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Mechada Florencia",
           "descripcion": "Carne mechada cubierta de queso mantecoso derretido, champiñón y choclo.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Planchado",
           "descripcion": "Jamón pierna y queso gouda en pan molde tostado.",
-          "precio": 6990
+          "precio": 6990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Pollo Palta",
           "descripcion": "Pollo en trozos servido con palta hass molida y un toque de mayonesa en pan de molde.",
-          "precio": 7990
+          "precio": 7990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "SÁNDWICHES",
+      "seccion_padre": "SALADOS",
+      "pagina": 6
     },
     {
       "id": "para-compartir",
       "nombre": "Para Compartir",
-      "titulo_original": "PARA COMPARTIR",
-      "pagina": 7,
       "productos": [
         {
           "nombre": "Tabla 3 Carnes",
           "descripcion": "Posta rosada, lomo vetado salteado con verduras, pollo marinado con champiñones, porción de papas fritas.",
-          "precio": 25990
+          "precio": 25990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Tabla Florencia",
           "descripcion": "Ceviche, camarones al ajillo, chicken wings, carne salteada, papas fritas, BBQ y guacamole.",
-          "precio": 25990
+          "precio": 25990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Papas Supremas",
           "descripcion": "Papas fritas con pollo y vacuno a la crema, choclo y topping de tocino ciboulette.",
-          "precio": 12990
+          "precio": 12990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Mix Quesadillas",
           "descripcion": "Mix de quesadillas de vacuno, camarón y pollo con mix de queso, morrón y choclo.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Chorrillana",
           "descripcion": "Cama de papas fritas con pollo, vacuno, 4 huevos fritos y cebolla caramelizada.",
-          "precio": 14990
+          "precio": 14990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Pollitos Fritos",
           "descripcion": "Pollos fritos acompañados de papas fritas.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Porción de Papas Fritas",
           "descripcion": "500 gramos de papas fritas.",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Empanadas de queso",
           "descripcion": "Porción de 6 empanadas.",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "PARA COMPARTIR",
+      "pagina": 7
     },
     {
       "id": "platos-de-fondo",
       "nombre": "Platos de Fondo",
-      "titulo_original": "PLATOS DE FONDO",
-      "pagina": 7,
       "nota": "Transforma cualquiera en a lo pobre POR $ 1.490",
-      "extra": {
-        "nombre": "A lo pobre",
-        "precio_adicional": 1490
-      },
       "productos": [
         {
           "nombre": "Lomo Vetado",
           "descripcion": "Lomo vetado 300 gr con acompañamiento.",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Lomo Salteado",
           "descripcion": "Trozos de lomo salteados al wok, con cebolla morada, tomate y salsa de soya, acompañado de crujientes papas fritas y arroz graneado.",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Salmón",
           "descripcion": "Trozo de salmón 300 gr, con acompañamiento.",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Supremo a la plancha",
           "descripcion": "Pechuga de pollo deshuesada, cocida a la plancha con acompañamiento.",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Ceviche Mixto",
           "descripcion": "Reineta, salmón, camarón, choclo peruano, cebolla morada, cancha y palta.",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {
+        "nombre": "A lo pobre",
+        "precio_adicional": 1490
+      },
+      "extras": [],
+      "titulo_original": "PLATOS DE FONDO",
+      "pagina": 7
     },
     {
       "id": "whisky",
       "nombre": "Whisky",
-      "titulo_original": "WHISKY",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Johnnie Walker Red",
           "precio": 5690,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Johnnie Red"
         },
         {
           "nombre": "Johnnie Walker Black",
           "precio": 7490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Johnnie Black"
         },
         {
           "nombre": "Johnnie Walker Double Black",
           "precio": 10990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Johnnie Double Black"
         },
         {
           "nombre": "Johnnie Walker Blue Label",
           "precio": 39990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Johnnie Blue Label"
         },
         {
           "nombre": "Chivas 12",
-          "precio": 7490
+          "precio": 7490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Chivas 18",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Jack Daniel's 7",
           "precio": 6490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Jack Daniels 7"
         },
         {
           "nombre": "Jack Daniel's Apple",
           "precio": 6490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Jack Daniels Apple"
         },
         {
           "nombre": "Jack Daniel's Honey",
           "precio": 6490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Jack Daniels Honey"
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "WHISKY",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "destilados",
       "nombre": "Destilados",
-      "titulo_original": "DESTILADOS",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Mistral 35°",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Mistral Nobel 40°",
-          "precio": 5490
+          "precio": 5490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Gin Beefeater",
-          "precio": 5990
+          "precio": 5990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Havana Especial",
-          "precio": 5490
+          "precio": 5490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Pisco Bou Variedades",
-          "precio": 8990
+          "precio": 8990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "DESTILADOS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "tequila",
       "nombre": "Tequila",
-      "titulo_original": "TEQUILA",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Corto de Tequila J. Cuervo",
-          "precio": 2490
+          "precio": 2490,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "TEQUILA",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "vinos",
       "nombre": "Vinos",
-      "titulo_original": "VINOS",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Castillo de Molina",
-          "subcategoria": "Botellas",
-          "precio": 13990
+          "precio": 13990,
+          "variantes": [],
+          "vegano": false,
+          "subcategoria": "Botellas"
         },
         {
           "nombre": "Miguel Torres",
-          "subcategoria": "Botellas",
-          "precio": 17990
+          "precio": 17990,
+          "variantes": [],
+          "vegano": false,
+          "subcategoria": "Botellas"
         },
         {
           "nombre": "Toro de Piedra",
-          "subcategoria": "Botellas",
-          "precio": 16990
+          "precio": 16990,
+          "variantes": [],
+          "vegano": false,
+          "subcategoria": "Botellas"
         },
         {
           "nombre": "Copa de Vino",
-          "precio": 4290
+          "precio": 4290,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "VINOS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "licores",
       "nombre": "Licores",
-      "titulo_original": "LICORES",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Fernet",
-          "precio": 5390
+          "precio": 5390,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Drambuie",
-          "precio": 5890
+          "precio": 5890,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Baileys",
-          "precio": 6190
+          "precio": 6190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Jägermeister",
           "precio": 6190,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Jagger"
         },
         {
           "nombre": "Corto de Amaretto",
-          "precio": 2590
+          "precio": 2590,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "LICORES",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "cervezas",
       "nombre": "Cervezas",
-      "titulo_original": "CERVEZAS",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 8,
       "productos": [
         {
           "nombre": "Torobayo 500 cc",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Austral Calafate 500 cc",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Kunstmann Torobayo",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Austral Calafate",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Royal",
-          "precio": 3490
+          "precio": 3490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Heineken",
-          "precio": 3490
+          "precio": 3490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Sin Alcohol",
-          "precio": 3490
+          "precio": 3490,
+          "variantes": [],
+          "vegano": false
         }
       ],
+      "extra": {},
       "extras": [
         {
           "nombre": "Chelada",
@@ -1010,171 +1259,226 @@
           "nombre": "Michelada",
           "precio_adicional": 1290
         }
-      ]
+      ],
+      "titulo_original": "CERVEZAS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 8
     },
     {
       "id": "cocktails",
       "nombre": "Cocktails",
-      "titulo_original": "COCKTAILS",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 9,
       "productos": [
         {
           "nombre": "Mojito Cubano",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Mojito Sabores",
-          "precio": 5490
+          "precio": 5490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Ramazzotti",
           "precio": 5990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Ramazzoti"
         },
         {
           "nombre": "Aperol",
-          "precio": 5990
+          "precio": 5990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Tropical Gin",
-          "precio": 6490
+          "precio": 6490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Daiquiri Sabores",
           "precio": 5490,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Daikiri Sabores"
         },
         {
           "nombre": "Piña Colada",
-          "precio": 5790
+          "precio": 5790,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Tequila Margarita",
-          "precio": 5490
+          "precio": 5490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Tom Collins",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Pisco Sour",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Saltamontes",
-          "precio": 5690
+          "precio": 5690,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Amaretto Sour",
-          "precio": 4490
+          "precio": 4490,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Florencia Sour",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Sangría",
-          "precio": 4990
+          "precio": 4990,
+          "variantes": [],
+          "vegano": false
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "COCKTAILS",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 9
     },
     {
       "id": "sin-alcohol",
       "nombre": "Sin Alcohol",
-      "titulo_original": "SIN ALCOHOL",
-      "seccion_padre": "BEBESTIBLES",
-      "pagina": 9,
       "productos": [
         {
           "nombre": "Agua Mineral",
-          "precio": 2190
+          "precio": 2190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Bebida en Lata",
-          "precio": 2190
+          "precio": 2190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Limonada Menta/Jengibre",
           "precio": 3990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Limonada Menta/Gengibre"
         },
         {
           "nombre": "Jugo Natural",
-          "precio": 3990
+          "precio": 3990,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Limonada Variedades",
-          "precio": 4190
+          "precio": 4190,
+          "variantes": [],
+          "vegano": false
         },
         {
           "nombre": "Energética",
           "precio": 2990,
+          "variantes": [],
+          "vegano": false,
           "nombre_original": "Energetica"
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "SIN ALCOHOL",
+      "seccion_padre": "BEBESTIBLES",
+      "pagina": 9
     },
     {
       "id": "happy-hour",
       "nombre": "Happy Hour",
-      "titulo_original": "HAPPY Hour 2X",
-      "pagina": 10,
-      "tipo": "promocion",
       "productos": [
         {
           "nombre": "Ramazzotti",
-          "promo": "2x",
           "precio": 8990,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x",
           "nombre_original": "Ramazzoti"
         },
         {
           "nombre": "Aperol",
-          "promo": "2x",
-          "precio": 8990
+          "precio": 8990,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         },
         {
           "nombre": "Mojito Cubano",
-          "promo": "2x",
-          "precio": 7990
+          "precio": 7990,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         },
         {
           "nombre": "Mojito Sabores",
-          "promo": "2x",
-          "precio": 8490
+          "precio": 8490,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         },
         {
           "nombre": "Tropical Gin",
-          "promo": "2x",
-          "precio": 9990
+          "precio": 9990,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         },
         {
           "nombre": "Mistral 35 + 1 Bebida",
-          "promo": "2x",
-          "precio": 6290
+          "precio": 6290,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         },
         {
           "nombre": "Michelada 330 cc",
           "descripcion": "Heineken, Corona o Royal.",
-          "promo": "2x",
           "precio": 5990,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x",
           "nombre_original": "Michelada 330cc"
         },
         {
           "nombre": "Sour Variedades",
-          "promo": "2x",
-          "precio": 7490
+          "precio": 7490,
+          "variantes": [],
+          "vegano": false,
+          "promo": "2x"
         }
-      ]
+      ],
+      "extra": {},
+      "extras": [],
+      "titulo_original": "HAPPY Hour 2X",
+      "pagina": 10,
+      "tipo": "promocion"
     }
-  ],
-  "observaciones": [
-    "Los nombres y descripciones fueron corregidos ortográficamente respecto al PDF (Espresso, Cappuccino, texturizada, Orange Coffee, manjar, Jengibre, Daiquiri, Ramazzotti, Jägermeister, Jack Daniel's, Johnnie Walker, etc.). Cuando cambió el nombre de un producto, el texto original del PDF se conserva en 'nombre_original'. Los títulos de categoría corregidos: HAMBURGUESAS, BRUNCH Y BOLLERÍA, SÁNDWICHES.",
-    "Helados Rozzeto usa formato '$3600' sin punto de miles; se normalizó a entero.",
-    "Tabla 3 Carnes aparece como '25.990' sin signo $; se asume CLP.",
-    "Mechada Florencia aparece como '$9990' sin punto; normalizado a 9990.",
-    "Mojito Cubano en Happy Hour aparece como '2X 7.990' sin signo $.",
-    "'SALADOS' (p.6) y 'BEBESTIBLES' (p.8-9) son secciones padre que agrupan subcategorías; se registraron en 'seccion_padre'.",
-    "La textura de papel arrugado del fondo es una imagen raster de 1400×1400 px en escala de grises; para web se puede reemplazar por un color plano #faeeee o usar una textura similar con blend-mode multiply sobre #fff2f2.",
-    "El isotipo (círculo fucsia con F y grano de café) está embebido como imagen raster de 246×240 px; conviene pedir el vector original para la web."
   ]
 }
