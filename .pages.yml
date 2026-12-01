@@ -75,15 +75,14 @@ content:
                 label: Variantes (tamaños, sabores…)
                 type: object
                 list: true
+                description: Opcional. Las filas sin nombre o sin precio no se muestran en la carta.
                 fields:
                   - name: nombre
                     label: Nombre
                     type: string
-                    required: true
                   - name: precio
                     label: Precio (CLP)
                     type: number
-                    required: true
                     options:
                       min: 0
               - name: imagen
@@ -128,11 +127,9 @@ content:
               - name: nombre
                 label: Nombre
                 type: string
-                required: true
               - name: precio_adicional
                 label: Precio adicional (CLP)
                 type: number
-                required: true
                 options:
                   min: 0
           # Datos de la carta impresa: se guardan pero no se editan.

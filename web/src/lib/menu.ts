@@ -36,9 +36,20 @@ export type Categoria = {
   productos: Producto[];
 };
 
+/** El CMS puede guardar filas vacías en listas (variantes, extras): se descartan. */
+const completo = (x: { nombre?: string; [k: string]: unknown } | null | undefined, precio: string) =>
+  !!x && !!x.nombre && typeof x[precio] === "number" && (x[precio] as number) > 0;
+
 export const categorias = (carta.categorias as Categoria[])
   .filter((c) => c && c.id)
-  .map((c) => ({ ...c, productos: (c.productos ?? []).filter((p) => p && p.nombre) }));
+  .map((c) => ({
+    ...c,
+    extra: completo(c.extra, "precio_adicional") ? c.extra : undefined,
+    extras: (c.extras ?? []).filter((e) => completo(e, "precio_adicional")),
+    productos: (c.productos ?? [])
+      .filter((p) => p && p.nombre)
+      .map((p) => ({ ...p, variantes: (p.variantes ?? []).filter((v) => completo(v, "precio")) })),
+  }));
 export const meta = carta.meta;
 export const byId = Object.fromEntries(categorias.map((c) => [c.id, c]));
 
